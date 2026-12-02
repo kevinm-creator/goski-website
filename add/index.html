@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a Friend on GoSki</title>
+  <meta name="description" content="Add a friend on GoSki: open this link on your phone to send them a friend request in Meet Up.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon/icon-32.png">
+  <meta property="og:title" content="Add me on GoSki">
+  <meta property="og:description" content="Open this link on your phone to add me as a friend in GoSki.">
+  <meta property="og:image" content="https://goskiapp.com/assets/og-image-v2.png">
+  <meta property="og:url" content="https://goskiapp.com/add/">
+  <style>
+    @font-face { font-family: "Inter"; src: url("/fonts/inter-latin-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    html, body { min-height: 100%; margin: 0; }
+    body { display: grid; place-items: center; min-height: 100vh; padding: 24px 16px; box-sizing: border-box; background: linear-gradient(180deg, #020617, #070d2f 60%, #072348); color: #f8fafc; font-family: "Inter", system-ui, sans-serif; text-align: center; }
+    main { max-width: 440px; }
+    .icon { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+    h1 { margin: 24px 0 0; font-size: clamp(2.2rem, 8vw, 3.2rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
+    p { margin: 12px 0 0; color: #94a3b8; font-size: 1.1rem; line-height: 1.45; }
+    .tag { display: none; margin: 18px 0 0; color: #f8fafc; font-size: 1.9rem; font-weight: 800; letter-spacing: .06em; }
+    .open { display: none; margin-top: 22px; padding: 14px 26px; border: 1px solid rgba(96,165,250,.4); border-radius: 14px; background: #2563eb; color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+    .open:hover { background: #3b82f6; }
+    .on-phone, .on-computer, .no-tag { display: none; }
+    [data-tag] .tag { display: block; }
+    [data-tag][data-phone] .open { display: inline-block; }
+    [data-tag][data-phone] .on-phone { display: block; }
+    [data-tag]:not([data-phone]) .on-computer { display: block; }
+    html:not([data-tag]) .no-tag { display: block; }
+    .get { margin-top: 30px; font-size: 1rem; }
+    .store-badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 16px; margin-top: 14px; }
+    .store-badge { display: inline-block; border-radius: 12px; }
+    .store-badge img { display: block; width: auto; height: 52px; }
+    .store-badge--play img { height: 77px; margin: -13px; }
+  </style>
+  <script>
+    // An "add me" link from GoSki's Meet Up: https://goskiapp.com/add/#K7Q2M. The rider's tag rides after the "#", which
+    // a browser never sends to a server, so this site does not learn it. The button hands the tag to the GoSki app,
+    // which opens Add Friend with it filled in; nothing is sent until the rider taps Send there.
+    (function () {
+      var found = /^#?([A-Za-z0-9]{5})$/.exec(location.hash || '');
+      if (!found) return;
+      var tag = found[1].toUpperCase();
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var android = !ios && /Android/i.test(ua);
+      var root = document.documentElement;
+      root.setAttribute('data-tag', tag);
+      if (ios || android) root.setAttribute('data-phone', ios ? 'ios' : 'android');
+      document.addEventListener('DOMContentLoaded', function () {
+        document.getElementById('tag').textContent = '#' + tag;
+        // Android: an intent link, so a phone without GoSki goes to Google Play instead of doing nothing.
+        var play = 'https://play.google.com/store/apps/details?id=com.GoSki.myapp';
+        document.getElementById('open').href = android
+          ? 'intent://friend/' + tag + '#Intent;scheme=com.goski.app;package=com.GoSki.myapp;S.browser_fallback_url=' + encodeURIComponent(play) + ';end'
+          : 'com.goski.app://friend/' + tag;
+      });
+    })();
+  </script>
+</head>
+<body>
+  <main>
+    <img class="icon" src="/assets/icon/icon-180.png" width="88" height="88" alt="GoSki app icon">
+    <h1>Add a Friend</h1>
+    <p class="tag" id="tag"></p>
+    <p class="on-phone">Open GoSki to send this rider a friend request.</p>
+    <p class="on-computer">Open this link on your phone. Or, in GoSki, go to Meet Up, tap Friends, then Add Friend, and type this tag.</p>
+    <p class="no-tag">This link is missing its rider tag. Ask your friend to share it again.</p>
+    <a class="open" id="open" href="/get/">Open GoSki</a>
+    <p class="get">No GoSki yet? Get it free on the App Store (iOS) or Google Play (Android), then open this link again.</p>
+    <div class="store-badges">
+      <a class="store-badge" href="https://apps.apple.com/us/app/goski-ski-tracker-maps/id6759206548"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" height="52" alt="Download on the App Store"></a>
+      <a class="store-badge store-badge--play" href="https://play.google.com/store/apps/details?id=com.GoSki.myapp"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="201" height="78" alt="Get it on Google Play"></a>
+    </div>
+  </main>
+</body>
+</html>
