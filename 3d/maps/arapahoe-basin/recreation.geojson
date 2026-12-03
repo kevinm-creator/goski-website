@@ -1,0 +1,459 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/403508139",
+      "properties": {
+        "name": "Davos Glade",
+        "sourceId": "way/403508139",
+        "tags": {
+          "name": "Davos Glade",
+          "piste:difficulty": "advanced",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403508139"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "advanced",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/403508139@-105.8845098,39.6203828",
+        "trailId": "way/403508139",
+        "trailName": "Davos Glade",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.88434582196169,
+          39.61964292658312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/403553569",
+      "properties": {
+        "name": "TB Glade",
+        "sourceId": "way/403553569",
+        "tags": {
+          "name": "TB Glade",
+          "piste:difficulty": "intermediate",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403553569"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "intermediate",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/403553569@-105.8691199,39.6337484",
+        "junctionReview": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "reason": "Ends on Weasel Way. Gap 35.3 m in OpenStreetMap.",
+          "target": "way/403553570@-105.8675601,39.6335411",
+          "extensionMeters": 35.32
+        },
+        "trailId": "way/403553569",
+        "trailName": "TB Glade",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86888771241854,
+          39.63414895274732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/403560965",
+      "properties": {
+        "name": "North Glade",
+        "sourceId": "way/403560965",
+        "tags": {
+          "name": "North Glade",
+          "piste:difficulty": "expert",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403560965"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "extreme",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/403560965@-105.8747231,39.6351194",
+        "trailId": "way/403560965",
+        "trailName": "North Glade",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87490830716965,
+          39.635260537129284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/403706315",
+      "properties": {
+        "name": "Lightning Trees",
+        "sourceId": "way/403706315",
+        "tags": {
+          "name": "Lightning Trees",
+          "piste:difficulty": "expert",
+          "piste:grooming": "backcountry",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403706315"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "extreme",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/403706315@-105.8824918,39.6110815",
+        "junctionReview": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "reason": "Lightning Trees ends where Crags comes down, in the Zuma hike-back terrain. Gap 0.6 m.",
+          "target": "usgs-3dep/crags@-105.8836474,39.614968",
+          "extensionMeters": 0.62
+        },
+        "trailId": "way/403706315",
+        "trailName": "Lightning Trees",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.88321716198149,
+          39.61102140990361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/778414395",
+      "properties": {
+        "name": "Christmas Trees",
+        "sourceId": "way/778414395",
+        "tags": {
+          "gladed": "yes",
+          "name": "Christmas Trees",
+          "piste:difficulty": "expert",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/778414395"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "extreme",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/778414395@-105.878271,39.6375088",
+        "trailId": "way/778414395",
+        "trailName": "Christmas Trees",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8782530776585,
+          39.63795408793399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/778414401",
+      "properties": {
+        "name": "East Woods",
+        "sourceId": "way/778414401",
+        "tags": {
+          "gladed": "yes",
+          "name": "East Woods",
+          "piste:difficulty": "advanced",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/778414401"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "advanced",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/778414401@-105.876564,39.6321899",
+        "junctionReview": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "reason": "Starts at the Pallavicini top on Pali Cornice. Gap 26.9 m in OpenStreetMap.",
+          "target": "way/403344564@-105.8760346,39.6322435",
+          "extensionMeters": 26.85
+        },
+        "trailId": "way/778414401",
+        "trailName": "East Woods",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87700281804219,
+          39.63179897881998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1213733494",
+      "properties": {
+        "name": "Glockenspiel Glade",
+        "sourceId": "way/1213733494",
+        "tags": {
+          "gladed": "yes",
+          "name": "Glockenspiel Glade",
+          "piste:difficulty": "advanced",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/1213733494"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "advanced",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/1213733494@-105.8867758,39.625694",
+        "trailId": "way/1213733494",
+        "trailName": "Glockenspiel Glade",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.88757854114405,
+          39.62591911345049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1455898206",
+      "properties": {
+        "name": "Timber Glades",
+        "sourceId": "way/1455898206",
+        "tags": {
+          "name": "Timber Glades",
+          "piste:difficulty": "expert",
+          "piste:grooming": "backcountry",
+          "piste:type": "downhill"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/1455898206"
+          }
+        ],
+        "kind": "recreation",
+        "difficulty": "extreme",
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "connectivityId": "way/1455898206@-105.8756786,39.6350385",
+        "trailId": "way/1455898206",
+        "trailName": "Timber Glades",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87582206850556,
+          39.635319206141396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs-3dep/cabin-glades",
+      "properties": {
+        "name": "Cabin Glades",
+        "kind": "recreation",
+        "sourceId": "usgs-3dep/cabin-glades",
+        "geometrySource": {
+          "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+          "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json",
+          "license": "Public domain (U.S. Geological Survey 3D Elevation Program)",
+          "method": "Smooth line on the lidar bare-earth terrain within 25 m of a rough route down the middle of OpenStreetMap's piste area for this run (way/1561872701, area=yes, which has no run line), from its top to its bottom; ends joined onto the runs it meets. Approximate."
+        },
+        "identification": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "note": "The map prints CABIN GLADES (blue square) in the trees between East Gully and Half Moon Glades."
+        },
+        "approximate": true,
+        "reviewedAt": "2026-10-31",
+        "sources": [
+          {
+            "type": "usgs-3dep",
+            "id": "usgs-3dep/cabin-glades",
+            "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+            "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json"
+          }
+        ],
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficulty": "intermediate",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "connectivityId": "usgs-3dep/cabin-glades@-105.8675869,39.6291511",
+        "trailId": "usgs-3dep/cabin-glades",
+        "trailName": "Cabin Glades",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86770069559057,
+          39.62946006175079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs-3dep/half-moon-glades",
+      "properties": {
+        "name": "Half Moon Glades",
+        "kind": "recreation",
+        "sourceId": "usgs-3dep/half-moon-glades",
+        "geometrySource": {
+          "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+          "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json",
+          "license": "Public domain (U.S. Geological Survey 3D Elevation Program)",
+          "method": "Smooth line on the lidar bare-earth terrain within 25 m of a rough route down the middle of OpenStreetMap's piste area for this run (way/1561872700, area=yes, which has no run line), from its top to its bottom; ends joined onto the runs it meets. Approximate."
+        },
+        "identification": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "note": "The map prints HALF MOON GLADES (black diamond) in the trees between Cabin Glades and West Gully, below Dragon."
+        },
+        "approximate": true,
+        "reviewedAt": "2026-10-31",
+        "sources": [
+          {
+            "type": "usgs-3dep",
+            "id": "usgs-3dep/half-moon-glades",
+            "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+            "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json"
+          }
+        ],
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficulty": "advanced",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "connectivityId": "usgs-3dep/half-moon-glades@-105.8692517,39.6286843",
+        "trailId": "usgs-3dep/half-moon-glades",
+        "trailName": "Half Moon Glades",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86915243113708,
+          39.629123596024435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "usgs-3dep/miners-glade",
+      "properties": {
+        "name": "Miner's Glade",
+        "kind": "recreation",
+        "sourceId": "usgs-3dep/miners-glade",
+        "geometrySource": {
+          "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+          "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json",
+          "license": "Public domain (U.S. Geological Survey 3D Elevation Program)",
+          "method": "Smooth line on the lidar bare-earth terrain within 25 m of a rough route down the middle of OpenStreetMap's piste area for this run (way/1561993434, area=yes, which has no run line), from its top to its bottom; ends joined onto the runs it meets. Approximate."
+        },
+        "identification": {
+          "reference": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+          "note": "The Zuma Bowl panel prints MINER'S GLADE (blue square) in the trees left of Independence and the Zuma Lift."
+        },
+        "approximate": true,
+        "reviewedAt": "2026-10-31",
+        "sources": [
+          {
+            "type": "usgs-3dep",
+            "id": "usgs-3dep/miners-glade",
+            "dataset": "USGS 3DEP lidar point cloud USGS_LPC_CO_Central_Western_2016_LAS_2018",
+            "url": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/USGS_LPC_CO_Central_Western_2016_LAS_2018/ept.json"
+          }
+        ],
+        "treeSkiing": true,
+        "treeSkiingSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "difficulty": "intermediate",
+        "difficultySource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "verifiedAgainst": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "connectivityId": "usgs-3dep/miners-glade@-105.8795426,39.618238",
+        "trailId": "usgs-3dep/miners-glade",
+        "trailName": "Miner's Glade",
+        "category": "tree-skiing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.88010345218069,
+          39.618183927245376
+        ]
+      }
+    }
+  ]
+}

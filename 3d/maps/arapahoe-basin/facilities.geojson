@@ -1,0 +1,1342 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "parking:way/37353339",
+      "properties": {
+        "name": "Early Riser",
+        "kind": "parking",
+        "osmSource": "https://www.openstreetmap.org/way/37353339",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8754223,
+              39.6419041
+            ],
+            [
+              -105.8750892,
+              39.6417099
+            ],
+            [
+              -105.8749159,
+              39.6416662
+            ],
+            [
+              -105.874564,
+              39.6416794
+            ],
+            [
+              -105.8741434,
+              39.6416728
+            ],
+            [
+              -105.8736284,
+              39.6416397
+            ],
+            [
+              -105.8733795,
+              39.6416331
+            ],
+            [
+              -105.8730705,
+              39.6416464
+            ],
+            [
+              -105.8727701,
+              39.6416992
+            ],
+            [
+              -105.8725727,
+              39.6417389
+            ],
+            [
+              -105.8725727,
+              39.6419768
+            ],
+            [
+              -105.8723495,
+              39.6420561
+            ],
+            [
+              -105.8724268,
+              39.6423205
+            ],
+            [
+              -105.8725067,
+              39.6426197
+            ],
+            [
+              -105.8726961,
+              39.6426274
+            ],
+            [
+              -105.8732861,
+              39.6423506
+            ],
+            [
+              -105.8734812,
+              39.6423259
+            ],
+            [
+              -105.8736799,
+              39.6423007
+            ],
+            [
+              -105.8743408,
+              39.6419636
+            ],
+            [
+              -105.8747614,
+              39.6418843
+            ],
+            [
+              -105.8750446,
+              39.6418975
+            ],
+            [
+              -105.8754223,
+              39.6419041
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parking-pin:way/37353339",
+      "properties": {
+        "name": "Parking · Early Riser",
+        "kind": "amenity",
+        "category": "parking",
+        "lotName": "Early Riser",
+        "description": "Parking lot. Pin marks the mapped lot, not an entrance or live availability.",
+        "osmSource": "https://www.openstreetmap.org/way/37353339",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87391817005664,
+          39.6418116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parking:way/39408931",
+      "properties": {
+        "name": "High Noon",
+        "kind": "parking",
+        "osmSource": "https://www.openstreetmap.org/way/39408931",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.869682,
+              39.6436326
+            ],
+            [
+              -105.8695652,
+              39.6436155
+            ],
+            [
+              -105.8694832,
+              39.64358
+            ],
+            [
+              -105.8694229,
+              39.6434183
+            ],
+            [
+              -105.869373,
+              39.6431574
+            ],
+            [
+              -105.8693495,
+              39.6428681
+            ],
+            [
+              -105.8693065,
+              39.642674
+            ],
+            [
+              -105.8694406,
+              39.6420832
+            ],
+            [
+              -105.8695157,
+              39.6418944
+            ],
+            [
+              -105.8695484,
+              39.6417587
+            ],
+            [
+              -105.8694031,
+              39.6419304
+            ],
+            [
+              -105.8688988,
+              39.6425418
+            ],
+            [
+              -105.8683999,
+              39.6431944
+            ],
+            [
+              -105.8682953,
+              39.6431636
+            ],
+            [
+              -105.8681299,
+              39.6431077
+            ],
+            [
+              -105.8693569,
+              39.6416966
+            ],
+            [
+              -105.8695991,
+              39.6415543
+            ],
+            [
+              -105.8697927,
+              39.6415242
+            ],
+            [
+              -105.8698322,
+              39.6416702
+            ],
+            [
+              -105.869843,
+              39.6418354
+            ],
+            [
+              -105.8698108,
+              39.6419882
+            ],
+            [
+              -105.8696391,
+              39.6426285
+            ],
+            [
+              -105.869694,
+              39.6427315
+            ],
+            [
+              -105.8700297,
+              39.6425488
+            ],
+            [
+              -105.870378,
+              39.6424381
+            ],
+            [
+              -105.8706219,
+              39.6423732
+            ],
+            [
+              -105.870727,
+              39.6423904
+            ],
+            [
+              -105.8707976,
+              39.6424439
+            ],
+            [
+              -105.8708701,
+              39.6426506
+            ],
+            [
+              -105.8709652,
+              39.6428031
+            ],
+            [
+              -105.8710018,
+              39.6429289
+            ],
+            [
+              -105.8711199,
+              39.6430542
+            ],
+            [
+              -105.871072,
+              39.6431461
+            ],
+            [
+              -105.8710237,
+              39.6431857
+            ],
+            [
+              -105.8708016,
+              39.6432316
+            ],
+            [
+              -105.8706198,
+              39.6432844
+            ],
+            [
+              -105.8704181,
+              39.6434117
+            ],
+            [
+              -105.8702453,
+              39.6435034
+            ],
+            [
+              -105.8700313,
+              39.643603
+            ],
+            [
+              -105.8697286,
+              39.6436323
+            ],
+            [
+              -105.869682,
+              39.6436326
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parking-pin:way/39408931",
+      "properties": {
+        "name": "Parking · High Noon",
+        "kind": "amenity",
+        "category": "parking",
+        "lotName": "High Noon",
+        "description": "Parking lot. Pin marks the mapped lot, not an entrance or live availability.",
+        "osmSource": "https://www.openstreetmap.org/way/39408931",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87023637366164,
+          39.64308095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parking:way/403402712",
+      "properties": {
+        "name": "Last Chance",
+        "kind": "parking",
+        "osmSource": "https://www.openstreetmap.org/way/403402712",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8703406,
+              39.64397
+            ],
+            [
+              -105.8700696,
+              39.6438224
+            ],
+            [
+              -105.8698899,
+              39.6437594
+            ],
+            [
+              -105.8697183,
+              39.6437098
+            ],
+            [
+              -105.869552,
+              39.6437676
+            ],
+            [
+              -105.8693428,
+              39.643937
+            ],
+            [
+              -105.8691014,
+              39.6440155
+            ],
+            [
+              -105.868758,
+              39.6436561
+            ],
+            [
+              -105.8684657,
+              39.6433814
+            ],
+            [
+              -105.8682672,
+              39.6432492
+            ],
+            [
+              -105.8680982,
+              39.6431707
+            ],
+            [
+              -105.8679453,
+              39.643464
+            ],
+            [
+              -105.8677093,
+              39.6440485
+            ],
+            [
+              -105.8675752,
+              39.6444399
+            ],
+            [
+              -105.8675001,
+              39.6447125
+            ],
+            [
+              -105.8674813,
+              39.6448963
+            ],
+            [
+              -105.8675028,
+              39.6450636
+            ],
+            [
+              -105.8675739,
+              39.6452722
+            ],
+            [
+              -105.8676624,
+              39.6453992
+            ],
+            [
+              -105.8677482,
+              39.645485
+            ],
+            [
+              -105.8678206,
+              39.6454085
+            ],
+            [
+              -105.8679091,
+              39.645327
+            ],
+            [
+              -105.8679534,
+              39.645235
+            ],
+            [
+              -105.8679829,
+              39.6450657
+            ],
+            [
+              -105.8680741,
+              39.6448901
+            ],
+            [
+              -105.8683101,
+              39.644729
+            ],
+            [
+              -105.8685408,
+              39.6444812
+            ],
+            [
+              -105.8685462,
+              39.6442137
+            ],
+            [
+              -105.8684831,
+              39.6439359
+            ],
+            [
+              -105.8684402,
+              39.6438791
+            ],
+            [
+              -105.8683021,
+              39.6437181
+            ],
+            [
+              -105.8683691,
+              39.6435859
+            ],
+            [
+              -105.869098,
+              39.6442117
+            ],
+            [
+              -105.8694876,
+              39.6443294
+            ],
+            [
+              -105.8703406,
+              39.64397
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parking-pin:way/403402712",
+      "properties": {
+        "name": "Parking · Last Chance",
+        "kind": "amenity",
+        "category": "parking",
+        "lotName": "Last Chance",
+        "description": "Parking lot. Pin marks the mapped lot, not an entrance or live availability.",
+        "osmSource": "https://www.openstreetmap.org/way/403402712",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.86954107188802,
+          39.644031999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodge:way/37353340",
+      "properties": {
+        "name": "A-Frame Base Lodge",
+        "kind": "base",
+        "description": "Restrooms · Food & drink",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restroom:way/37353340",
+      "properties": {
+        "name": "Restrooms · A-Frame Base Lodge",
+        "kind": "amenity",
+        "category": "restroom",
+        "description": "Inside A-Frame Base Lodge. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:way/37353340",
+      "properties": {
+        "name": "Food & drink · A-Frame Base Lodge",
+        "kind": "amenity",
+        "category": "food",
+        "description": "Inside A-Frame Base Lodge. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/37353340:6th Alley Bar & Grill",
+      "properties": {
+        "name": "6th Alley Bar & Grill",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside A-Frame Base Lodge. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/37353340:The Legends Café",
+      "properties": {
+        "name": "The Legends Café",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside A-Frame Base Lodge. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/37353340:Coffee Corner",
+      "properties": {
+        "name": "Coffee Corner",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside A-Frame Base Lodge. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodge:way/403401196",
+      "properties": {
+        "name": "Black Mountain Lodge",
+        "kind": "base",
+        "description": "Restrooms · Food & drink",
+        "osmSource": "https://www.openstreetmap.org/way/403401196",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87005939996769,
+          39.634250050000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restroom:way/403401196",
+      "properties": {
+        "name": "Restrooms · Black Mountain Lodge",
+        "kind": "amenity",
+        "category": "restroom",
+        "description": "Inside Black Mountain Lodge. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401196",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87005939996769,
+          39.634250050000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:way/403401196",
+      "properties": {
+        "name": "Food & drink · Black Mountain Lodge",
+        "kind": "amenity",
+        "category": "food",
+        "description": "Inside Black Mountain Lodge. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401196",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87005939996769,
+          39.634250050000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/403401196:Black Mountain Lodge",
+      "properties": {
+        "name": "Black Mountain Lodge",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside Black Mountain Lodge. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401196",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87005939996769,
+          39.634250050000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodge:way/403401024",
+      "properties": {
+        "name": "il Rifugio",
+        "kind": "base",
+        "description": "Restrooms · Food & drink",
+        "osmSource": "https://www.openstreetmap.org/way/403401024",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8751643,
+          39.6250397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restroom:way/403401024",
+      "properties": {
+        "name": "Restrooms · il Rifugio",
+        "kind": "amenity",
+        "category": "restroom",
+        "description": "Inside il Rifugio. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401024",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8751643,
+          39.6250397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:way/403401024",
+      "properties": {
+        "name": "Food & drink · il Rifugio",
+        "kind": "amenity",
+        "category": "food",
+        "description": "Inside il Rifugio. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401024",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8751643,
+          39.6250397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/403401024:il Rifugio",
+      "properties": {
+        "name": "il Rifugio",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside il Rifugio. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/403401024",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8751643,
+          39.6250397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lodge:way/1216124775",
+      "properties": {
+        "name": "Steilhang Hut",
+        "kind": "base",
+        "description": "Restrooms · Food & drink",
+        "osmSource": "https://www.openstreetmap.org/way/1216124775",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87111195,
+          39.62749895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restroom:way/1216124775",
+      "properties": {
+        "name": "Restrooms · Steilhang Hut",
+        "kind": "amenity",
+        "category": "restroom",
+        "description": "Inside Steilhang Hut. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/1216124775",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87111195,
+          39.62749895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:way/1216124775",
+      "properties": {
+        "name": "Food & drink · Steilhang Hut",
+        "kind": "amenity",
+        "category": "food",
+        "description": "Inside Steilhang Hut. Icon is anchored to the lodge, not an exact entrance. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/1216124775",
+        "officialSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87111195,
+          39.62749895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "restaurant:way/1216124775:Steilhang Hut",
+      "properties": {
+        "name": "Steilhang Hut",
+        "kind": "restaurant",
+        "category": "food",
+        "description": "Inside Steilhang Hut. Seasonal services; check resort hours.",
+        "osmSource": "https://www.openstreetmap.org/way/1216124775",
+        "officialSource": "https://www.arapahoebasin.com/restaurants/",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87111195,
+          39.62749895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building:way/37353340",
+      "properties": {
+        "name": "Arapahoe Basin Base Lodge",
+        "sourceId": "way/37353340",
+        "tags": {
+          "addr:city": "Keystone",
+          "addr:housenumber": "28194",
+          "addr:postcode": "80435",
+          "addr:state": "CO",
+          "addr:street": "US Hwy 6",
+          "amenity_1": "bar",
+          "amenity_2": "restaurant",
+          "amenity_3": "toilet",
+          "building": "yes",
+          "ele": "3286",
+          "name": "Arapahoe Basin Base Lodge",
+          "phone": "+1-888-272-7246",
+          "shop": "outdoor"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/37353340"
+          }
+        ],
+        "kind": "building",
+        "osmSource": "https://www.openstreetmap.org/way/37353340",
+        "buildingUse": "lodge",
+        "food": true,
+        "classificationSource": "https://www.openstreetmap.org/way/37353340",
+        "heightMeters": 8,
+        "category": "lodge",
+        "reviewedAt": "2026-10-31",
+        "renderMode": "2d-footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8717792,
+              39.6420127
+            ],
+            [
+              -105.8715794,
+              39.6420421
+            ],
+            [
+              -105.8716175,
+              39.6421953
+            ],
+            [
+              -105.8715591,
+              39.6422039
+            ],
+            [
+              -105.8716329,
+              39.6425009
+            ],
+            [
+              -105.8716587,
+              39.6424971
+            ],
+            [
+              -105.8716857,
+              39.6426055
+            ],
+            [
+              -105.8718381,
+              39.642583
+            ],
+            [
+              -105.8718177,
+              39.6425013
+            ],
+            [
+              -105.8718452,
+              39.6424972
+            ],
+            [
+              -105.8717811,
+              39.6422393
+            ],
+            [
+              -105.8718336,
+              39.6422315
+            ],
+            [
+              -105.8717792,
+              39.6420127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building:way/403401024",
+      "properties": {
+        "name": "il Rifugio",
+        "sourceId": "way/403401024",
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "il Rifugio",
+          "toilets": "yes"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403401024"
+          }
+        ],
+        "kind": "building",
+        "osmSource": "https://www.openstreetmap.org/way/403401024",
+        "buildingUse": "lodge",
+        "food": true,
+        "classificationSource": "https://www.openstreetmap.org/way/403401024",
+        "heightMeters": 8,
+        "category": "lodge",
+        "reviewedAt": "2026-10-31",
+        "renderMode": "2d-footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8753178,
+              39.6250266
+            ],
+            [
+              -105.8752878,
+              39.6251111
+            ],
+            [
+              -105.8750108,
+              39.6250528
+            ],
+            [
+              -105.8750408,
+              39.6249683
+            ],
+            [
+              -105.8753178,
+              39.6250266
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building:way/403401196",
+      "properties": {
+        "name": "Black Mountain Lodge",
+        "sourceId": "way/403401196",
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "drinking_water": "yes",
+          "name": "Black Mountain Lodge",
+          "toilets": "yes"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403401196"
+          }
+        ],
+        "kind": "building",
+        "osmSource": "https://www.openstreetmap.org/way/403401196",
+        "buildingUse": "lodge",
+        "food": true,
+        "classificationSource": "https://www.openstreetmap.org/way/403401196",
+        "heightMeters": 8,
+        "category": "lodge",
+        "reviewedAt": "2026-10-31",
+        "renderMode": "2d-footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8698723,
+              39.6340553
+            ],
+            [
+              -105.869957,
+              39.6343844
+            ],
+            [
+              -105.8700025,
+              39.6343774
+            ],
+            [
+              -105.8700108,
+              39.6344099
+            ],
+            [
+              -105.8701146,
+              39.6343941
+            ],
+            [
+              -105.8701045,
+              39.6343551
+            ],
+            [
+              -105.8701422,
+              39.6343493
+            ],
+            [
+              -105.8701347,
+              39.63432
+            ],
+            [
+              -105.8702119,
+              39.6343071
+            ],
+            [
+              -105.8701771,
+              39.6341792
+            ],
+            [
+              -105.8700956,
+              39.634193
+            ],
+            [
+              -105.8700531,
+              39.6340277
+            ],
+            [
+              -105.8698723,
+              39.6340553
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building:way/403402109",
+      "properties": {
+        "name": "Guest Services",
+        "sourceId": "way/403402109",
+        "tags": {
+          "building": "yes",
+          "name": "Guest Services",
+          "shop": "ticket",
+          "shop_1": "tickets"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/403402109"
+          }
+        ],
+        "kind": "building",
+        "osmSource": "https://www.openstreetmap.org/way/403402109",
+        "buildingUse": "info",
+        "food": false,
+        "classificationSource": "https://www.openstreetmap.org/way/403402109",
+        "heightMeters": 8,
+        "category": "info",
+        "reviewedAt": "2026-10-31",
+        "renderMode": "2d-footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8721516,
+              39.6423602
+            ],
+            [
+              -105.871974,
+              39.6423964
+            ],
+            [
+              -105.871935,
+              39.642283
+            ],
+            [
+              -105.8721126,
+              39.6422468
+            ],
+            [
+              -105.8721516,
+              39.6423602
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building:way/1216124775",
+      "properties": {
+        "name": "Steilhang Hut",
+        "sourceId": "way/1216124775",
+        "tags": {
+          "amenity": "restaurant",
+          "building": "yes",
+          "name": "Steilhang Hut"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "way/1216124775"
+          }
+        ],
+        "kind": "building",
+        "osmSource": "https://www.openstreetmap.org/way/1216124775",
+        "buildingUse": "lodge",
+        "food": true,
+        "classificationSource": "https://www.openstreetmap.org/way/1216124775",
+        "heightMeters": 8,
+        "category": "lodge",
+        "reviewedAt": "2026-10-31",
+        "renderMode": "2d-footprint"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8710322,
+              39.6275917
+            ],
+            [
+              -105.8712126,
+              39.6275787
+            ],
+            [
+              -105.8711917,
+              39.6274062
+            ],
+            [
+              -105.8710113,
+              39.6274192
+            ],
+            [
+              -105.8710322,
+              39.6275917
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:node/5594084794",
+      "properties": {
+        "name": "The Legends Cafè",
+        "sourceId": "node/5594084794",
+        "tags": {
+          "addr:city": "Keystone",
+          "addr:housenumber": "28194",
+          "addr:postcode": "80435",
+          "addr:state": "CO",
+          "addr:street": "US Hwy 6",
+          "amenity": "cafe",
+          "name": "The Legends Cafè"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "node/5594084794"
+          }
+        ],
+        "kind": "restaurant",
+        "category": "food",
+        "osmSource": "https://www.openstreetmap.org/node/5594084794",
+        "serviceSource": "https://www.openstreetmap.org/node/5594084794",
+        "buildingId": "way/37353340",
+        "sourcePoint": [
+          -105.8717038,
+          39.6423664
+        ],
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "food:node/9770298064",
+      "properties": {
+        "name": "Sixth Alley Bar",
+        "sourceId": "node/9770298064",
+        "tags": {
+          "amenity": "pub",
+          "level": "1",
+          "name": "Sixth Alley Bar"
+        },
+        "sources": [
+          {
+            "type": "openstreetmap",
+            "id": "node/9770298064"
+          }
+        ],
+        "kind": "restaurant",
+        "category": "food",
+        "osmSource": "https://www.openstreetmap.org/node/9770298064",
+        "serviceSource": "https://www.openstreetmap.org/node/9770298064",
+        "buildingId": "way/37353340",
+        "sourcePoint": [
+          -105.8717101,
+          39.6421042
+        ],
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.87169634900616,
+          39.6422177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "building-label:way/403402109",
+      "properties": {
+        "name": "Guest Services",
+        "kind": "building-label",
+        "buildingId": "way/403402109",
+        "buildingUse": "info",
+        "osmSource": "https://www.openstreetmap.org/way/403402109",
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8720433,
+          39.6423216
+        ]
+      }
+    }
+  ]
+}

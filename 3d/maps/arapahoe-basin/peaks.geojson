@@ -1,0 +1,284 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 358943519,
+      "properties": {
+        "name": "Lenawee Mountain",
+        "elevationFeet": 13204,
+        "elevationLabel": "13,204 ft",
+        "osmSource": "https://www.openstreetmap.org/node/358943519",
+        "elevationSource": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reviewedAt": "2026-10-31",
+        "contextReviewed": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8555664,
+          39.6299869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:0",
+      "properties": {
+        "name": "East Wall",
+        "text": "East Wall",
+        "kind": "terrain",
+        "near": [
+          "North Pole",
+          "Willy's Wide",
+          "Snorkel Nose"
+        ],
+        "openMeters": 150,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label EAST WALL on the ridge above the East Wall chutes.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8638446,
+          39.6250555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:1",
+      "properties": {
+        "name": "Montezuma Bowl",
+        "text": "Montezuma Bowl",
+        "kind": "terrain",
+        "near": [
+          "Cooper",
+          "Gentling",
+          "Mountain Goat Traverse"
+        ],
+        "openMeters": 36,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label MONTEZUMA BOWL at the Zuma Lift top on both panels.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8782975,
+          39.6189431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:2",
+      "properties": {
+        "name": "The Beavers",
+        "text": "The Beavers",
+        "kind": "terrain",
+        "near": [
+          "Peaceful Valley",
+          "Loafer",
+          "Beaver Bowl"
+        ],
+        "openMeters": 118,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label THE BEAVERS above Peaceful Valley.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8835515,
+          39.6231049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:3",
+      "properties": {
+        "name": "Pallavicini",
+        "text": "Pallavicini",
+        "kind": "terrain",
+        "near": [
+          "Pali Main Street",
+          "The Spine",
+          "Pali Cornice"
+        ],
+        "difficulty": "extreme",
+        "openMeters": 116,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label PALLAVICINI (EX) on the open Pallavicini face between Pali Main Street and Pali Cornice.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8784038,
+          39.6323022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:4",
+      "properties": {
+        "name": "The Steep Gullies",
+        "text": "The Steep\nGullies",
+        "kind": "terrain",
+        "near": [
+          "Steep Gully 2",
+          "Steep Gully 3",
+          "Steep Gully 1"
+        ],
+        "difficulty": "extreme",
+        "openMeters": 150,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label THE STEEP GULLIES (EX) over the gullies.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8830204,
+          39.6368632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:5",
+      "properties": {
+        "name": "West Woods",
+        "text": "West Woods",
+        "kind": "terrain",
+        "near": [
+          "Dreamcatcher",
+          "Tinker Toy",
+          "Peaceful Valley"
+        ],
+        "openMeters": 150,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label WEST WOODS (black box) among The Beavers runs above Dreamcatcher.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.887692,
+          39.6217932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:6",
+      "properties": {
+        "name": "Dog Woods",
+        "text": "Dog Woods",
+        "kind": "terrain",
+        "near": [
+          "Jetta",
+          "Jaeger",
+          "Loafer"
+        ],
+        "openMeters": 58,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label DOG WOODS (black box) between Jetta and Loafer.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8847321,
+          39.6264178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:7",
+      "properties": {
+        "name": "Beacon Basin",
+        "text": "Beacon Basin",
+        "kind": "terrain",
+        "near": [
+          "The Landing Strip",
+          "bottom:Lenawee Express"
+        ],
+        "openMeters": 150,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label BEACON BASIN (grey diamond) beside the Lenawee Express bottom.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8652832,
+          39.6364015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:8",
+      "properties": {
+        "name": "Mountain Goat Plaza",
+        "text": "Mountain\nGoat Plaza",
+        "kind": "terrain",
+        "near": [
+          "bottom:Black Mountain Express",
+          "High Noon"
+        ],
+        "openMeters": 37,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label MOUNTAIN GOAT PLAZA at the Black Mountain Express base.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8708926,
+          39.638154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "terrain:9",
+      "properties": {
+        "name": "The Beach",
+        "text": "The Beach",
+        "kind": "terrain",
+        "near": [
+          "bottom:Pallavicini Lift",
+          "Pali Wog"
+        ],
+        "openMeters": 150,
+        "source": "https://www.arapahoebasin.com/uploaded/trailmaps/a%20basin%20map%202025.pdf",
+        "reason": "Official map label THE BEACH along the base parking below Pallavicini.",
+        "approximate": true,
+        "reviewedAt": "2026-10-31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.8770752,
+          39.6404906
+        ]
+      }
+    }
+  ]
+}
