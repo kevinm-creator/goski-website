@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Arapahoe Basin in 3D | Try GoSki</title>
+  <meta name="description" content="Spin Arapahoe Basin's 3D trail map from the GoSki app, with Satellite Overlay and Mountain Intelligence: wind, snow depth, powder zones and sun. Free on the App Store and Google Play.">
+  <meta name="theme-color" content="#020617">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32-DR2c516n.png">
+  <meta property="og:title" content="Arapahoe Basin in 3D: try the GoSki trail map">
+  <meta property="og:description" content="Spin the mountain, turn on Satellite, and see wind, snow depth, powder zones and sun on the slopes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://goskiapp.com/3d/">
+  <meta property="og:image" content="https://goskiapp.com/3d/og-arapahoe-basin-3d-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arapahoe Basin's 3D trail map in the GoSki app">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' data: blob: https://cloudflareinsights.com; worker-src 'self' blob:; font-src 'self' data:">
+  <script>
+    // The demo's clock: the moment its weather was saved (2026-12-03T18:00:00Z), running on from when the page opened, so the
+    // map's sun, light and forecast hours match the saved data whatever day someone opens it.
+    (function () {
+      var T0 = Date.parse('2026-12-03T18:00:00Z'), RealDate = Date, shift = T0 - RealDate.now();
+      var now = function () { return RealDate.now() + shift; };
+      window.Date = new Proxy(RealDate, {
+        construct: function (target, args, newTarget) { return Reflect.construct(target, args.length ? args : [now()], newTarget); },
+        apply: function () { return new RealDate(now()).toString(); },
+        get: function (target, key, receiver) { return key === 'now' ? now : Reflect.get(target, key, receiver); }
+      });
+      // Satellite Overlay's photo tiles, beside this page.
+      window.__demoSat = function (id) {
+        return document.baseURI.replace(/[?#].*$/, '').replace(/[^/]*$/, '') + 'sat/' + id + '/{z}/{x}/{y}.webp';
+      };
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-BJLnIJ46.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DIGQE3tN.css">
+</head>
+<body>
+  <div class="demo" id="demo">
+    <header class="demo-top">
+      <a class="demo-brand" href="https://goskiapp.com/" aria-label="GoSki home">
+        <img src="./assets/icon-180-8yQ6FFTM.png" width="30" height="30" alt="">
+        <span>GoSki</span>
+      </a>
+      <span class="demo-tag">Interactive 3D demo</span>
+    </header>
+    <main class="demo-stage" id="demo-stage">
+      <div class="demo-map" id="demo-map">
+        <div class="demo-loading"><span class="demo-spinner"></span>Loading Arapahoe Basin in 3D&hellip;</div>
+      </div>
+    </main>
+    <footer class="demo-get" id="demo-get">
+      <p class="demo-get__line"><strong>Get GoSki free</strong> on iPhone and Android</p>
+      <div class="demo-badges">
+        <a class="demo-badge" id="get-ios" href="https://apps.apple.com/us/app/goski-ski-tracker-maps/id6759206548?pt=127637101&amp;ct=fb-group-3d&amp;mt=8">
+          <img src="./assets/app-store-black-en-us-CVyK0T4N.svg" width="150" height="50" alt="Download on the App Store">
+        </a>
+        <a class="demo-badge demo-badge--play" id="get-android" href="https://play.google.com/store/apps/details?id=com.GoSki.myapp&amp;referrer=utm_source%3Dfacebook%26utm_medium%3Dgroup%26utm_campaign%3Dfb-group-3d">
+          <img src="./assets/google-play-en-us-BAXiFmDF.png" width="193" height="75" alt="Get it on Google Play">
+        </a>
+      </div>
+      <p class="demo-fine">Demo weather: NOAA forecast for Thu, Dec 3, 11 AM MST. Some features require GoSki PRO. GoSki is not affiliated with Arapahoe Basin.</p>
+    </footer>
+  </div>
+</body>
+</html>

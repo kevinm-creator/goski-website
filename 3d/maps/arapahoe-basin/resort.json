@@ -1,0 +1,49 @@
+{
+  "id": "arapahoe-basin",
+  "name": "Arapahoe Basin",
+  "region": "Colorado",
+  "center": [
+    -105.874,
+    39.628
+  ],
+  "bounds": [
+    -105.897,
+    39.606,
+    -105.851,
+    39.65
+  ],
+  "terrain": {
+    "minZoom": 8,
+    "maxZoom": 14,
+    "encoding": "terrarium",
+    "exaggeration": 1.2,
+    "format": "webp",
+    "source": "mapterhorn"
+  },
+  "appResortIds": [
+    38
+  ],
+  "ratedNames": true,
+  "camera": {
+    "center": [
+      -105.8752,
+      39.6318
+    ],
+    "zoom": 13.1,
+    "pitch": 50,
+    "bearing": 185
+  },
+  "version": "63ab1d74e3a84449",
+  "woodland": true,
+  "zones": true,
+  "credits": [
+    {
+      "label": "© OpenStreetMap contributors",
+      "url": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "label": "Terrain: Mapterhorn",
+      "url": "https://mapterhorn.com/attribution"
+    }
+  ]
+}

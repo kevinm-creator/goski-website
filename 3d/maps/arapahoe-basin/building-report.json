@@ -1,0 +1,41 @@
+{
+  "buildingCount": 5,
+  "foodLocationCount": 12,
+  "excluded": [
+    {
+      "sourceId": "way/403402251",
+      "reason": "unclassified-building-use"
+    },
+    {
+      "sourceId": "way/404176201",
+      "reason": "unclassified-building-use"
+    },
+    {
+      "sourceId": "way/404176203",
+      "reason": "unclassified-building-use"
+    },
+    {
+      "sourceId": "way/404176204",
+      "reason": "unclassified-building-use"
+    },
+    {
+      "sourceId": "way/585364159",
+      "reason": "unclassified-building-use"
+    },
+    {
+      "sourceId": "way/1159556616",
+      "reason": "unclassified-building-use"
+    }
+  ],
+  "unclassified": [
+    "way/403402251",
+    "way/404176201",
+    "way/404176203",
+    "way/404176204",
+    "way/585364159",
+    "way/1159556616"
+  ],
+  "sourceNotes": [],
+  "excludedPois": [],
+  "sourceHash": "8830261f2a96425cd56de480098072d8bf7c8170d906d57bdcca8289a0a83058"
+}
