@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add a Friend on GoSki</title>
+  <meta name="description" content="Add a friend on GoSki: open this link on your phone to send them a friend request in Meet Up.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#020617">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icon/icon-32.png">
+  <meta property="og:title" content="Add me on GoSki">
+  <meta property="og:description" content="Open this link on your phone to add me as a friend in GoSki.">
+  <meta property="og:image" content="https://goskiapp.com/assets/og-image-v2.png">
+  <meta property="og:url" content="https://goskiapp.com/add/">
+  <script>
+    // An "add me" link from GoSki's Meet Up: https://goskiapp.com/add/#K7Q2M, shared as a link or scanned as a code.
+    // The rider's tag rides after the "#", which a browser never sends to a server, so this site does not learn it.
+    //
+    // A phone that has GoSki opens it on Add Friend with the tag filled in (nothing is sent until the rider taps Send
+    // there). A phone that does not have GoSki goes to its store page:
+    // - Android: the phone is asked to open GoSki; when GoSki is not on it, the same step lands on Google Play.
+    // - iPhone: a web page cannot tell whether an app is installed. Safari can, so its own banner at the top of this
+    //   page reads OPEN or VIEW. Once GoSki's iPhone app is registered with goskiapp.com (IPHONE_OPENS_APP_ITSELF
+    //   below), an iPhone that has GoSki never sees this page, and one that does not goes straight to the App Store.
+    // Add ?stay to the address to see the page without being sent on.
+    (function () {
+      var APP_ID = '6759206548';
+      var APP_STORE = 'https://apps.apple.com/app/apple-store/id' + APP_ID + '?pt=127637101&ct=add-friend&mt=8';
+      var PLAY = 'https://play.google.com/store/apps/details?id=com.GoSki.myapp&referrer=' + encodeURIComponent('utm_source=add-friend&utm_medium=link');
+      // Turn on only after a GoSki build with goskiapp.com registered is in the App Store: before that, an iPhone
+      // that has GoSki would be sent to the App Store too.
+      var IPHONE_OPENS_APP_ITSELF = false;
+      var found = /^#?([A-Za-z0-9]{5})$/.exec(location.hash || '');
+      var tag = found ? found[1].toUpperCase() : null;
+      var stay = new URLSearchParams(location.search).has('stay');
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      var android = !ios && /Android/i.test(ua);
+      var root = document.documentElement;
+      // Safari's own banner: OPEN hands the link to GoSki, VIEW goes to the App Store.
+      document.write('<meta name="apple-itunes-app" content="app-id=' + APP_ID + (tag ? ', app-argument=com.goski.app://friend/' + tag : '') + '">');
+      if (ios || android) root.setAttribute('data-phone', ios ? 'ios' : 'android');
+      if (!tag) return;
+      root.setAttribute('data-tag', tag);
+      var open = android
+        ? 'intent://friend/' + tag + '#Intent;scheme=com.goski.app;package=com.GoSki.myapp;S.browser_fallback_url=' + encodeURIComponent(PLAY) + ';end'
+        : 'com.goski.app://friend/' + tag;
+      document.addEventListener('DOMContentLoaded', function () {
+        document.getElementById('tag').textContent = '#' + tag;
+        document.getElementById('open').href = open;
+      });
+      if (stay) return;
+      if (android) { root.setAttribute('data-going', 'app'); location.href = open; }
+      else if (ios && IPHONE_OPENS_APP_ITSELF) { root.setAttribute('data-going', 'store'); location.replace(APP_STORE); }
+    })();
+  </script>
+  <style>
+    @font-face { font-family: "Inter"; src: url("/fonts/inter-latin-wght.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+    html, body { min-height: 100%; margin: 0; }
+    body { display: grid; place-items: center; min-height: 100vh; padding: 24px 16px; box-sizing: border-box; background: linear-gradient(180deg, #020617, #070d2f 60%, #072348); color: #f8fafc; font-family: "Inter", system-ui, sans-serif; text-align: center; }
+    main { max-width: 440px; }
+    .icon { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px rgba(255,255,255,.12); }
+    h1 { margin: 24px 0 0; font-size: clamp(2.2rem, 8vw, 3.2rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
+    p { margin: 12px 0 0; color: #94a3b8; font-size: 1.1rem; line-height: 1.45; }
+    .tag { display: none; margin: 18px 0 0; color: #f8fafc; font-size: 1.9rem; font-weight: 800; letter-spacing: .06em; }
+    .open { display: none; margin-top: 22px; padding: 14px 26px; border: 1px solid rgba(96,165,250,.4); border-radius: 14px; background: #2563eb; color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none; }
+    .open:hover { background: #3b82f6; }
+    .on-phone, .on-computer, .no-tag, .going { display: none; }
+    [data-tag] .tag { display: block; }
+    [data-tag][data-phone] .open { display: inline-block; }
+    [data-tag][data-phone]:not([data-going]) .on-phone { display: block; }
+    [data-going] .going { display: block; }
+    [data-tag]:not([data-phone]) .on-computer { display: block; }
+    html:not([data-tag]) .no-tag { display: block; }
+    .get { margin-top: 30px; font-size: 1rem; }
+    .store-badges { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 16px; margin-top: 14px; }
+    .store-badge { display: inline-block; border-radius: 12px; }
+    .store-badge img { display: block; width: auto; height: 52px; }
+    .store-badge--play img { height: 77px; margin: -13px; }
+    /* A phone is offered its own store only. */
+    [data-phone="ios"] .store-badge--play, [data-phone="android"] .store-badge--app { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="/assets/icon/icon-180.png" width="88" height="88" alt="GoSki app icon">
+    <h1>Add a Friend</h1>
+    <p class="tag" id="tag"></p>
+    <p class="on-phone">Open GoSki to send this rider a friend request.</p>
+    <p class="going">Opening GoSki&hellip; If nothing happens, tap below.</p>
+    <p class="on-computer">Open this link on your phone. Or, in GoSki, go to Meet Up, tap Friends, then Add Friend, and type this tag.</p>
+    <p class="no-tag">This link is missing its rider tag. Ask your friend to share it again.</p>
+    <a class="open" id="open" href="/get/">Open GoSki</a>
+    <p class="get">No GoSki yet? Get it free on the App Store (iOS) or Google Play (Android), then open this link again.</p>
+    <div class="store-badges">
+      <a class="store-badge store-badge--app" href="https://apps.apple.com/app/apple-store/id6759206548?pt=127637101&amp;ct=add-friend&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?size=250x83" width="156" height="52" alt="Download on the App Store"></a>
+      <a class="store-badge store-badge--play" href="https://play.google.com/store/apps/details?id=com.GoSki.myapp&amp;referrer=utm_source%3Dadd-friend%26utm_medium%3Dlink"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="201" height="78" alt="Get it on Google Play"></a>
+    </div>
+  </main>
+</body>
+</html>
