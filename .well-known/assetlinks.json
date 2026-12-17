@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.GoSki.myapp",
+      "sha256_cert_fingerprints": [
+        "FB:80:CB:5B:09:54:74:FB:4C:17:94:18:A5:6F:4B:BC:23:65:C8:71:BB:B0:35:94:DB:CC:BD:BC:9E:15:B0:A6"
+      ]
+    }
+  }
+]
