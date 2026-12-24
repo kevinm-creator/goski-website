@@ -12,10 +12,10 @@
 //   OPEN or VIEW.
 // Add ?stay to the address to see the page without being sent on.
 (function () {
-  // Turn on only after a GoSki build registered with goskiapp.com is live on both stores. Then an iPhone that still lands
+  // On since 2026-12-23 (Kevin: "Turn it on"): GoSki has been registered with goskiapp.com since 2.3.9, live on both stores. So an iPhone that still lands
   // here has no GoSki (or an old one), so it goes straight to the App Store; and a friend's private code is handed on too,
   // which builds before 2.3.9 do not understand.
-  var APP_OPENS_LINKS_ITSELF = false;
+  var APP_OPENS_LINKS_ITSELF = true;
   var APP_ID = '6759206548', PLAY_ID = 'com.GoSki.myapp';
   var root = document.documentElement, kind = root.getAttribute('data-kind');
   var campaign = { friend: 'add-friend', family: 'family-invite', group: 'group-invite' }[kind];
